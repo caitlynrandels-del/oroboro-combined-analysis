@@ -9,3 +9,5 @@ Nothing was altered in existing repositories. Speculative modeling only; no clin
 | `/workspace/private-notes/` and any private conversation transcript or personal details | — | kept out of this repository entirely |
 
 A wording note recorded in the analysis (and not changed here): `exit-seeking-scenario/RESULTS_SUMMARY.md` still says "it saturates"; the published `CONSOLIDATED_SUMMARY` already says "levels off". That file in [oroboro-exit-seeking-scenario](https://github.com/caitlynrandels-del/oroboro-exit-seeking-scenario) was not edited, in keeping with the add-only rule.
+
+Update (4 Dec 2026): the wording correction is now recorded in [ERRATA.md](https://github.com/caitlynrandels-del/oroboro-exit-seeking-scenario/blob/main/ERRATA.md) in that repository; `RESULTS_SUMMARY.md` itself is still unedited.
