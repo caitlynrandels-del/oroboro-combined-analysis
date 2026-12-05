@@ -1,4 +1,4 @@
-# Oroboro combined analysis (speculative modeling)
+# Oroboro combined analysis
 
 **Scope note: speculative computational modeling only. No clinical claims and no medical advice.** Herb, mineral, "predator" and "exit" entries are model inputs set by assumption, not recommendations. The numbers describe how the model behaves under those assumptions.
 
