@@ -31,3 +31,8 @@ Clearance gains in the forward combined run rest on assumed parameters, includin
 ## License and data
 
 Code and write-ups are shared for review. No third-party patient data are in this repository. No private conversation transcript or personal notes are included.
+
+## Copyright / License
+Copyright (c) 2026 Caitlyn Connor Randels. All rights reserved.
+
+Viewing and interacting with the site at https://ccrandels.com/ is permitted. Copying, modifying, redistributing, or reusing the code, design, data, or concepts (including Oroboro, Orb logic, Unified System, and RMF) without written permission is prohibited.
